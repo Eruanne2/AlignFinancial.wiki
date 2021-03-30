@@ -28,7 +28,7 @@
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
 
-## `transactions`
+## `transfers`
 | column name  | datatype | details               |
 |--------------|----------|-----------------------|
 | id           | integer  | not null, primary key |
