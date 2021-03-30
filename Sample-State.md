@@ -9,7 +9,8 @@
         lname: "Henderson",
         email: "slimjohn@example.com",
         address: "2327 Skyhawk Dr"
-        phone: "440-723-9487"
+        phone: "440-723-9487",
+        accountIds: [849274]
       },
       12: {
         id: 12,
@@ -17,8 +18,9 @@
         fname: "Sally",
         lname: "Brennack",
         email: "sallyanne@example.com",
-        address: ""
-        phone: ""
+        address: "",
+        phone: "",
+        accountIds: [837426, 219006]
       }
     },
     accounts: {
@@ -36,7 +38,8 @@
         userId: 12,
         external: false,
         interest_rate: .15,
-        balance: 1,032.06
+        balance: 1,032.06,
+        transfer_ids: [1]
       },
       219006: {
         id: 219006,
@@ -44,7 +47,8 @@
         userId: 12,
         external: false,
         interest_rate: 1.3,
-        balance: 17,843.12
+        balance: 17,843.12,
+        transfer_ids: [1]
       },
         219006: {
         id: 515,
@@ -52,7 +56,8 @@
         userId: 7,
         external: true,
         interest_rate: null,
-        balance: null
+        balance: null,
+        transfer_ids: [2]
       }
     },
     transfers: {
