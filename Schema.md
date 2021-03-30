@@ -20,7 +20,6 @@
 |---------------|----------|---------------------------|
 | id            | int      | not null, primary key     |
 | account_type  | string   | not null                  |
-| account_num   | integer  | not null, indexed, unique |
 | user_id       | integer  | not null, indexed         |
 | interest_rate | float    | not null                  |
 | balance       | float    | not null                  |
