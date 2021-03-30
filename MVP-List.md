@@ -6,8 +6,6 @@
 6. Transaction History/Search (04/14/2021, 1 day)
 7. Production README (04/15/2021, 1 day)
 
-
-Ally Financial is an online-only bank that offers a wide variety of financial services to their customers, including high-yield checkings and savings, CDs, commission-free stock trading, IRAs, and home/auto loans. Because Ally has no offices and everything is done purely online, their website is a clean interface designed around functionality and easy navigation. 
 Proposed MVPs:
 Dashboard including animated circle graph of account balances
 Create and close new checking/savings account
