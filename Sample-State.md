@@ -63,7 +63,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["The username and password you entered isn't valid. Try again."],
     transactionForm: ["Amount must be greater than $0.00"]
   },
   session: { currentUserId: 25 }
