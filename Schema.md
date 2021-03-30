@@ -19,10 +19,12 @@
 | column name   | datatype | details                   |
 |---------------|----------|---------------------------|
 | id            | int      | not null, primary key     |
+| routing_num   | int      | not null                  |
 | account_type  | string   | not null                  |
 | user_id       | integer  | not null, indexed         |
-| interest_rate | float    | not null                  |
-| balance       | float    | not null                  |
+| external      | boolean  | not null                  |
+| interest_rate | float    |                           |
+| balance       | float    |                           |
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
 
@@ -33,7 +35,6 @@
 | from_acct_id | integer  | not null              |
 | to_acct_id   | integer  | not null              |
 | amount       | float    | not null              |
-| external     | boolean  | not null              |
 | memo         | string   |                       |
 | created_at   | datetime | not null              |
 | updated_at   | datetime | not null              |
