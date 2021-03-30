@@ -21,19 +21,20 @@
 | id            | int      | not null, primary key     |
 | account_type  | string   | not null                  |
 | account_num   | integer  | not null, indexed, unique |
+| user_id       | integer  | not null, indexed         |
 | interest_rate | float    | not null                  |
 | balance       | float    | not null                  |
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
 
 ## `transactions`
-| column name | datatype | details               |
-|-------------|----------|-----------------------|
-| id          | integer  | not null, primary key |
-| from_acct   | integer  | not null              |
-| to_acct     | integer  | not null              |
-| amount      | float    | not null              |
-| external    | boolean  | not null              |
-| memo        | string   |                       |
-| created_at  | datetime | not null              |
-| updated_at  | datetime | not null              |
+| column name  | datatype | details               |
+|--------------|----------|-----------------------|
+| id           | integer  | not null, primary key |
+| from_acct_id | integer  | not null              |
+| to_acct_id   | integer  | not null              |
+| amount       | float    | not null              |
+| external     | boolean  | not null              |
+| memo         | string   |                       |
+| created_at   | datetime | not null              |
+| updated_at   | datetime | not null              |
