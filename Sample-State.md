@@ -77,7 +77,7 @@
   errors: {
     login: ["The username and password you entered isn't valid. Try again."],
     transferForm: ["Please enter an amount."],
-    linkAcctForm: [`There are ${errors[linkAcctForm].length-1} errors in the form you submitted.`, "Select an account type.", "Enter a valid routingnumber.", "Enter an account number.", "The account numbers you entered don’t match. Try again."]
+    linkAcctForm: [`There are ${errors[linkAcctForm].length-1} errors in the form you submitted.`, "Select an account type.", "Enter a valid routingnumber.", "Enter an account number.", "The account numbers you entered don’t match. Try again."],
     newAcctForm: ["Select an account type.", "Make a selection to continue."]
   },
   session: { currentUserId: 25 }
