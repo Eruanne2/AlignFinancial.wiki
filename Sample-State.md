@@ -55,7 +55,7 @@
         balance: null
       }
     },
-    transactions: {
+    transfers: {
       1: {
         fromAcctId: 837426,
         toAcctId: 219006,
@@ -76,7 +76,9 @@
   },
   errors: {
     login: ["The username and password you entered isn't valid. Try again."],
-    transactionForm: ["Please enter an amount."]
+    transferForm: ["Please enter an amount."],
+    linkAcctForm: [`There are ${errors[linkAcctForm].length-1} errors in the form you submitted.`, "Select an account type.", "Enter a valid routingnumber.", "Enter an account number.", "The account numbers you entered don’t match. Try again."]
+    newAcctForm: ["Select an account type.", "Make a selection to continue."]
   },
   session: { currentUserId: 25 }
 }
