@@ -30,7 +30,8 @@
         userId: 7,
         external: false,
         interest_rate: .15,
-        balance: 427.88
+        balance: 427.88,
+        transfer_ids: [2]
       },
       837426: {
         id: 837426,
@@ -71,7 +72,7 @@
         fromAcctId: 515,
         toAcctId: 849274,
         amount: 279.00,
-        memo: "Transfer cash payments from local account"
+        memo: "Transfer cash payment from local account"
       }
     }
   },
