@@ -1,3 +1,5 @@
+Align Financial, an Ally Bank clone, is an online-only bank that offers high-yield checkings and savings accounts. Because Align has no offices and all business is conducted online, their website is a clean interface designed around functionality and easy navigation.
+
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login (04/05/2021, 2 days)
 * Users can sign up, sign in, log out
