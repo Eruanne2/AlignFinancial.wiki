@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `sessions`
-* `POST /api/session` → `API::SessionsController#new` - create new session (login)
+* `POST /api/session` → `API::SessionsController#create` - create new session (login)
 * `DELETE /api/session/:id` → `API::SessionsController#destroy` - delete session (logout)
 ### `users`
 * `POST /api/users` → `API::UsersController#create` - create new user (sign up)
