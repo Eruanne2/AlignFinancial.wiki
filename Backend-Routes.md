@@ -12,10 +12,10 @@
 * `GET /api/users/:id` → `API::UsersController#show` - return user details
 * `PATCH /api/users/:id` → `API::UsersController#update` - edit user details
 ### `accounts`
-* `GET /api/users/:id/accounts` → `API::AccountsController#index` - return info for all accounts that belong to a user
-* `POST /api/users/:id/accounts` → `API::AccountsController#create` - create new account belonging to a user
+* `GET /api/accounts` → `API::AccountsController#index` - return info for all accounts
+* `POST /api/accounts` → `API::AccountsController#create` - create new account
 * `GET /api/accounts/:id` → `API::AccountsController#show` - return account details and transactions
 ### `transfers`
-* `POST /api/users/:id/transfers` → `API::TransfersController#create` - create new transfer between a user's accounts
-* `GET /api/users/:id/transfers` → `API::TransfersController#index` - return info for all transfers that belong to a user
+* `POST /api/transfers` → `API::TransfersController#create` - create new transfer
+* `GET /api/transfers` → `API::TransfersController#index` - return info for all transfers that belong to a user
 * `GET /api/transfers/:id` → `API::TransfersController#show` - return transfer details
