@@ -17,5 +17,5 @@
 * `GET /api/accounts/:id` → `API::AccountsController#show` - return account details and transactions
 ### `transfers`
 * `POST /api/transfers` → `API::TransfersController#create` - create new transfer
-* `GET /api/transfers` → `API::TransfersController#index` - return info for all transfers that belong to a user
+* `GET /api/transfers` → `API::TransfersController#index` - return info for all transfers
 * `GET /api/transfers/:id` → `API::TransfersController#show` - return transfer details
