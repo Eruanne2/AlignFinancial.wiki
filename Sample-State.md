@@ -72,7 +72,7 @@
         fromAcctId: 515,
         toAcctId: 849274,
         amount: 279.00,
-        memo: "Transfer cash payment from local account"
+        memo: "Transfer cash deposit from local account"
       }
     }
   },
