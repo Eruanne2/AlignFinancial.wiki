@@ -36,5 +36,5 @@
   * `TransfersIndex`
     * `TransferDetail`
 
-* `/open-account
+* `/open-account`
   * `NewAcctForm`
