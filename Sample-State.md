@@ -29,36 +29,36 @@
         accountType: "checking",
         userId: 7,
         external: false,
-        interest_rate: .15,
+        interestRate: .15,
         balance: 427.88,
-        transfer_ids: [2]
+        transferIds: [2]
       },
       837426: {
         id: 837426,
         accountType: "checking",
         userId: 12,
         external: false,
-        interest_rate: .15,
+        interestRate: .15,
         balance: 1,032.06,
-        transfer_ids: [1]
+        transferIds: [1]
       },
       219006: {
         id: 219006,
         accountType: "savings",
         userId: 12,
         external: false,
-        interest_rate: 1.3,
+        interestRate: 1.3,
         balance: 17,843.12,
-        transfer_ids: [1]
+        transferIds: [1]
       },
         219006: {
         id: 515,
         accountType: "checking",
         userId: 7,
         external: true,
-        interest_rate: null,
+        interestRate: null,
         balance: null,
-        transfer_ids: [2]
+        transferIds: [2]
       }
     },
     transfers: {
