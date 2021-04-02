@@ -4,11 +4,11 @@
   * `Splash`
   * `SplashNavBar`
   * `LogInSidebar` (toggle visibility)
-* `/login`
+* `/login` (AuthRoute)
   * `NavBar` (empty)
   * `SignInForm`
 
-* `/signup`
+* `/signup` (AuthRoute)
   * `NavBar` (empty)
 * `/signup/open-account`
   * `NewAcctForm`
@@ -17,24 +17,24 @@
 * `/signup/deposit`
   * `NewTransactionForm`
 
-* `/dashboard/:userId`
+* `/dashboard/:userId` (ProtectedRoute)
   * `NavBar`
   * `Snapshot`
   * `AcctsIndex`
     * `AcctView`
 
-* `/account-detail/:accountId`
+* `/account-detail/:accountId` (ProtectedRoute)
   * `AcctDetail`
   * `TranfersIndex`
     * `TransferDetail`
 
-* `/profile/userId`
+* `/profile/userId` (ProtectedRoute)
   * `UpdateUserForm`
 
-* `/transfer`
+* `/transfer` (ProtectedRoute)
   * `NewTransferForm`
   * `TransfersIndex`
     * `TransferDetail`
 
-* `/open-account`
+* `/open-account
   * `NewAcctForm`
