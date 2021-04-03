@@ -1,6 +1,6 @@
 # Frontend Routes
 
-* `/`
+* `/` (`AuthRoute`)
   * `Splash`
   * `SplashNavBar`
   * `LogInSidebar` (toggle visibility)
