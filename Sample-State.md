@@ -26,10 +26,10 @@
     accounts: {
       849274: {
         id: 849274,
-        accountType: "checking",
+        accountType: "money market",
         userId: 7,
         external: false,
-        interestRate: .15,
+        interestRate: .8,
         balance: 427.88,
         transferIds: [2]
       },
