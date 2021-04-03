@@ -23,8 +23,9 @@
 | `account_type`  | string   | not null                         |
 | `user_id`       | integer  | not null, indexed, foreign key   |
 | `external`      | boolean  | not null                         |
-| `interest_rate` | float    |                                  |
 | `balance`       | float    |                                  |
+| `interest_rate` | float    |                                  |
+| `transfer_limit | integer  |                                  |
 | `created_at`    | datetime | not null                         |
 | `updated_at`    | datetime | not null                         |
 * `user_id` references `users`
