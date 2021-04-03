@@ -79,7 +79,8 @@
   ui: {
     loading: false,
     nightMode: true,
-    accessibleView: false
+    accessibleView: false,
+    modal: false
   },
   errors: {
     login: ["The username and password you entered isn't valid. Try again."],
