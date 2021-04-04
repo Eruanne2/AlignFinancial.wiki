@@ -3,10 +3,11 @@
 * `/` (`AuthRoute`)
   * `Splash`
   * `SplashNavBar`
-  * `LogInSidebar` (toggle visibility)
+  * `LoginSidebar` (toggle visibility)
+    * `LoginForm`
 * `/login` (`AuthRoute`)
   * `NavBar` (empty)
-  * `SignInForm`
+  * `LoginForm`
 
 * `/signup` (`AuthRoute`)
   * `NavBar` (empty)
