@@ -6,8 +6,9 @@
     * `LoginSidebar` (hidden)
       * `LoginForm`
 * `/login` (`AuthRoute`)
-  * `Navbar` (empty)
-  * `LoginForm`
+  * `LoginPage`
+    * `Navbar` (empty)
+    * `LoginForm`
 
 * `/signup` (`AuthRoute`)
   * `Navbar` (empty)
