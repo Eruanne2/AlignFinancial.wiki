@@ -2,15 +2,15 @@
 
 * `/` (`AuthRoute`)
   * `Splash`
-  * `SplashNavBar`
+  * `SplashNavbar`
   * `LoginSidebar` (toggle visibility)
     * `LoginForm`
 * `/login` (`AuthRoute`)
-  * `NavBar` (empty)
+  * `Navbar` (empty)
   * `LoginForm`
 
 * `/signup` (`AuthRoute`)
-  * `NavBar` (empty)
+  * `Navbar` (empty)
 * `/signup/open-account`
   * `NewAcctForm`
 * `/signup/create-user`
@@ -19,23 +19,27 @@
   * `NewTransactionForm`
 
 * `/dashboard/:userId` (`ProtectedRoute`)
-  * `NavBar`
+  * `Navbar`
   * `Snapshot`
   * `AcctsIndex`
     * `AcctView`
 
 * `/account-detail/:accountId` (`ProtectedRoute`)
+  * `Navbar`
   * `AcctDetail`
   * `TranfersIndex`
     * `TransferDetail`
 
 * `/profile/userId` (`ProtectedRoute`)
+  * `Navbar`
   * `UpdateUserForm`
 
 * `/transfer` (`ProtectedRoute`)
+  * `Navbar`
   * `NewTransferForm`
   * `TransfersIndex`
     * `TransferDetail`
 
 * `/open-account`
+  * `Navbar`
   * `NewAcctForm`
