@@ -11,7 +11,7 @@ Align Financial, an Ally Bank clone, is an online-only bank that offers high-yie
 * Users can destroy accounts only if the account has a $0 balance
 ### 4. Dashboard (04/9/2021, 1 day)
 * Snapshot of each account
-* Animated circle graph of account balances  
+* Animated circle graph of account balances
 ### 5. Transactions (04/12/2021, 2 days)
 * Interest accrues on accounts every 60 seconds
 * Users must be logged in to make transactions
@@ -23,6 +23,7 @@ Align Financial, an Ally Bank clone, is an online-only bank that offers high-yie
 ### 7. Production README (04/15/2021, 1 day)
 ### 8. Bonus Features (04/16/2021, 1 day)
 * Add informational pages for other financial services
+* Accessible View
 * Dark Mode
 * Savings account Buckets
 * Add CD or loan options
