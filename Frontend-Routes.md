@@ -28,7 +28,6 @@
 * `/account-detail/:accountId` (`ProtectedRoute`)
   * `Navbar`
   * `SettingsSidebar` (hidden)
-  * `SettingsSidebar`
   * `AcctDetail`
   * `TranfersIndex`
     * `TransferDetail`
