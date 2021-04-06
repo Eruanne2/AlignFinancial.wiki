@@ -12,10 +12,10 @@
 
 * `/signup` (`AuthRoute`)
   * `Navbar` (empty)
-* `/signup/open-account`
-  * `NewAcctForm`
 * `/signup/create-user`
   * `NewUserForm`
+* `/signup/open-account`
+  * `NewAcctForm`
 * `/signup/deposit`
   * `NewTransactionForm`
 
