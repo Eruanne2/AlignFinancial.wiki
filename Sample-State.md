@@ -77,6 +77,7 @@
     }
   },
   ui: {
+    sidebar: true,
     loading: false,
     nightMode: true,
     accessibleView: false
