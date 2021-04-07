@@ -10,13 +10,14 @@
     * `Navbar` (empty)
     * `LoginForm`
 
-* `/signup` (`AuthRoute`)
+* `/signup/create-user` (`AuthRoute`)
   * `Navbar` (empty)
-* `/signup/create-user`
   * `NewUserForm`
-* `/signup/open-account`
+* `/signup/open-account` (`AuthRoute`)
+  * `Navbar` (empty)
   * `NewAcctForm`
-* `/signup/deposit`
+* `/signup/deposit` (`AuthRoute`)
+  * `Navbar` (empty)
   * `NewTransactionForm`
 
 * `/dashboard/:userId` (`ProtectedRoute`)
