@@ -15,6 +15,7 @@
 * `GET /api/accounts` → `API::AccountsController#index` - return info for all accounts
 * `POST /api/accounts` → `API::AccountsController#create` - create new account
 * `GET /api/accounts/:id` → `API::AccountsController#show` - return account details and transactions
+* `DELETE /api/accounts/:id` → `API::AccountsController#destroy` - delete account
 ### `transfers`
 * `POST /api/transfers` → `API::TransfersController#create` - create new transfer
 * `GET /api/transfers` → `API::TransfersController#index` - return info for all transfers
