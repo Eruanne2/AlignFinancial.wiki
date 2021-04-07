@@ -19,7 +19,7 @@
 | column name     | datatype | details                          |
 |-----------------|----------|----------------------------------|
 | `id`            | int      | not null, primary key            |
-| `acct_num       | int      | not null                         |
+| `acct_num`      | int      | not null                         |
 | `routing_num`   | int      | not null                         |
 | `account_type`  | string   | not null                         |
 | `user_id`       | integer  | not null, indexed, foreign key   |
