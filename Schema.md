@@ -26,7 +26,7 @@
 | `external`      | boolean  | not null                         |
 | `balance`       | float    |                                  |
 | `interest_rate` | float    |                                  |
-| `transfer_limit | integer  |                                  |
+| `transfer_limit`| integer  |                                  |
 | `created_at`    | datetime | not null                         |
 | `updated_at`    | datetime | not null                         |
 * `user_id` references `users`
