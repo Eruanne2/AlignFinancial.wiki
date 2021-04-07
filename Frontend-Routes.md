@@ -43,8 +43,8 @@
   * `Navbar`
     * `SettingsSidebar` (hidden)
   * `NewTransferForm`
-  * `TransfersIndex`
-    * `TransferDetail`
+    * `TransfersIndex`
+      * `TransferDetail`
 
 * `/open-account`
   * `Navbar`
